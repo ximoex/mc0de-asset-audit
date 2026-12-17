@@ -1,0 +1,43 @@
+{
+  "name": "mc0de-asset-audit",
+  "version": "1.0.4",
+  "description": "mC0de Asset Audit — Inventory and measure assets referenced by one public HTML page",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-asset-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-asset-audit/issues"
+  },
+  "main": "mc0de-asset-audit.cjs",
+  "bin": {
+    "mc0de-asset-audit": "./mc0de-asset-audit.cjs"
+  },
+  "files": [
+    "mc0de-asset-audit.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "scripts": {
+    "start": "node mc0de-asset-audit.cjs",
+    "test": "node test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "asset-audit",
+    "asset",
+    "audit",
+    "assets",
+    "performance",
+    "html"
+  ]
+}
